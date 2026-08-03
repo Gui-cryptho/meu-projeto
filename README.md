@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Projeto Prático
 
-## Getting Started
+Este projeto é uma aplicação web desenvolvida com Next.js, React e TypeScript.
 
-First, run the development server:
+## Stack utilizada
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS
+- ESLint
+- Prettier
+- Husky
+- Commitlint
+
+## Requisitos
+
+Antes de começar, certifique-se de ter instalado:
+
+- Node.js 20 ou superior
+- pnpm 9 ou superior
+
+## Instalação
+
+1. Clone o repositório:
+
+   ```bash
+   git clone <url-do-repositorio>
+   cd projeto-pratico
+   ```
+
+2. Instale as dependências:
+   ```bash
+   pnpm install
+   ```
+
+## Como rodar o projeto
+
+### Desenvolvimento
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+A aplicação ficará disponível em:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Build de produção
 
-## Learn More
+```bash
+pnpm build
+```
 
-To learn more about Next.js, take a look at the following resources:
+### Executar build de produção
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+pnpm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Scripts disponíveis
 
-## Deploy on Vercel
+- `pnpm dev` — inicia o servidor de desenvolvimento
+- `pnpm build` — gera a build de produção
+- `pnpm start` — roda a aplicação em modo produção
+- `pnpm lint` — executa a análise estática com ESLint
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Estrutura do projeto
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/app` — páginas e layout da aplicação
+- `src/modules` — módulos da aplicação
+- `src/shared` — componentes, hooks, utilidades e tipos reutilizáveis
+- `public` — arquivos estáticos
